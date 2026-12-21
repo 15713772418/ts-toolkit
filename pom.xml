@@ -4,21 +4,16 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>io.github.ts-toolkit</groupId>
+    <groupId>io.github.15713772418</groupId>
     <artifactId>ts-toolkit-parent</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
     <name>ts-toolkit-parent</name>
-    <description>Reusable task scheduling and data-integration toolkit for Java 8+ and Spring Boot</description>
+    <description>Lightweight Java 8+ task scheduling and data-integration toolkit (2 modules: core + starter)</description>
 
     <modules>
-        <module>ts-core</module>
-        <module>ts-conn-jdbc</module>
-        <module>ts-conn-file</module>
-        <module>ts-conn-http</module>
-        <module>ts-conn-script</module>
-        <module>ts-hooks</module>
-        <module>ts-spring-boot-starter</module>
+        <module>ts-toolkit-core</module>
+        <module>ts-toolkit-starter</module>
     </modules>
 
     <properties>
